@@ -4,10 +4,29 @@
 
 I am a software engineering student at Ghana Communication Technology University with a background in visual art. I build practical, accessible web applications and enjoy combining clean engineering with thoughtful design.
 
-- Based in Kumasi, Ghana
-- Focused on JavaScript, Python, HTML, CSS, PHP, SQL, and C++
-- Interested in software engineering, web development, Windows Server administration, and UI/UX
-- Currently improving my portfolio and expanding my project experience
+- **Location:** Kumasi, Ghana
+- **Focus:** JavaScript, Python, HTML, CSS, PHP, SQL, and C++
+- **Strengths:** Responsive web development, UI implementation, business storefronts, and WhatsApp-integrated workflows
+- **Career interests:** Graduate software engineering roles, internships, and frontend development opportunities
+
+## Selected Projects
+
+| Project | Description | Technology |
+| --- | --- | --- |
+| [Smart Printing Platform](https://printing-press-app.vercel.app) | Frontend platform for printing services and direct WhatsApp enquiries | HTML, CSS, JavaScript |
+| [Smart Store](https://ice-lime-one.vercel.app) | Responsive storefront with interactive browsing and WhatsApp purchasing | HTML, CSS, JavaScript |
+| [Luxe by Icce](https://icce2.vercel.app) | Mobile-first fashion storefront for bags, heels, sandals, and accessories | HTML, CSS, JavaScript |
+
+## Core Skills
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Featured Work
 
